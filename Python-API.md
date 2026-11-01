@@ -2,6 +2,8 @@
 
 适用版本：**v0.6.0 · Python 3.12**。项目安装名是 `openarm-runtime`，Python 导入名按模块区分。所有模块的导入均不会打开硬件；构造同步设备对象、启动采集器或进入控制上下文才会产生相应操作。
 
+> 按名称查类、函数、参数和返回值：[API 字典](https://github.com/TCXM/openarm-runtime/wiki/API-Dictionary)。按任务找可运行示例：[常用操作配方](https://github.com/TCXM/openarm-runtime/wiki/Python-Recipes)。
+
 [返回首页](https://github.com/TCXM/openarm-runtime/wiki/Home) · [安装与依赖](https://github.com/TCXM/openarm-runtime/wiki/Installation) · [命令参考](https://github.com/TCXM/openarm-runtime/wiki/CLI-Reference)
 
 ## 模块与依赖

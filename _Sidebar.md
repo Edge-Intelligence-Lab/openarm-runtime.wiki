@@ -5,6 +5,8 @@
 - [安装与配置](https://github.com/TCXM/openarm-runtime/wiki/Installation)
 - [CLI 命令参考](https://github.com/TCXM/openarm-runtime/wiki/CLI-Reference)
 - [Python API](https://github.com/TCXM/openarm-runtime/wiki/Python-API)
+- [API 字典](https://github.com/TCXM/openarm-runtime/wiki/API-Dictionary)
+- [Python 操作配方](https://github.com/TCXM/openarm-runtime/wiki/Python-Recipes)
 - [日常操作](https://github.com/TCXM/openarm-runtime/wiki/Operations)
 - [终端与远程访问](https://github.com/TCXM/openarm-runtime/wiki/Remote-Access)
 - [故障排查](https://github.com/TCXM/openarm-runtime/wiki/Troubleshooting)

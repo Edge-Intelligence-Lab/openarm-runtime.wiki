@@ -1,5 +1,7 @@
 # OpenArm Runtime 使用文档
 
+[Python API 字典](https://github.com/TCXM/openarm-runtime/wiki/API-Dictionary) · [Python 常用操作配方](https://github.com/TCXM/openarm-runtime/wiki/Python-Recipes)
+
 **适用版本：[v0.6.0](https://github.com/TCXM/openarm-runtime/releases/tag/v0.6.0)** · Python 3.12 · Linux 硬件工作站 · Mac / Windows 浏览器客户端
 
 OpenArm Runtime 将电机控制、主臂遥操、触觉和视觉放在同一个工作区。日常使用只需启动 `openarm-runtime platform`，访问 **http://127.0.0.1:8888**；从其他电脑访问时，只转发这一个端口。
